@@ -1,9 +1,9 @@
 {
   "components": {
     "gcsd-bench": "c30c8752f140b445b6da87b4159cc726ebfc5744",
-    "gcsd-cli": "31ec41c91ee96a1aeb53d1a7c59fdc29710628f2",
+    "gcsd-cli": "691c118c75c7f2375fb71ca6bf2ca8bcb2543f3e",
     "gcsd-mcp": "3039cd9dbffa67ed1eb340463394b9ebbba5a85c",
-    "gcsd-policy": "9783c4c1ce39273e395f3e70ec2f1b8d0950dced"
+    "gcsd-policy": "b9804005aab9963737304c885fc3661524abb3a1"
   },
   "dependencies": {
     "Open WebUI": "0.14.3 slim",
