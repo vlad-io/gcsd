@@ -1,0 +1,62 @@
+name: Workbench
+description: Chat, browser, viewer and terminal behaviour
+labels:
+- area:bench
+- needs-triage
+body:
+- type: markdown
+  attributes:
+    value: This report is **public**. Remove secrets, private data and personal details. [Report a security
+      vulnerability privately](https://github.com/vlad-io/gcsd/security/advisories/new).
+- type: dropdown
+  id: kind
+  attributes:
+    label: What would you like to report?
+    options:
+    - Bug
+    - Feature request
+    - Installation or upgrade
+    - Documentation
+    - Compatibility
+  validations:
+    required: true
+- type: input
+  id: version
+  attributes:
+    label: GCSD version
+    placeholder: Enter unknown if unavailable
+  validations:
+    required: true
+- type: input
+  id: context
+  attributes:
+    label: Browser, operating system and affected panel
+  validations:
+    required: true
+- type: textarea
+  id: observation
+  attributes:
+    label: What happened, or what do you need?
+    description: Include the observed behaviour or the problem a new feature would solve.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: How can we reproduce it?
+    description: Give a minimal example. For a request, describe the intended workflow.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: What outcome did you expect?
+  validations:
+    required: true
+- type: checkboxes
+  id: privacy
+  attributes:
+    label: Public report
+    options:
+    - label: I have removed secrets, private content and personal information.
+      required: true

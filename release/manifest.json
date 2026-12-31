@@ -1,0 +1,17 @@
+{
+  "components": {
+    "gcsd-bench": "c30c8752f140b445b6da87b4159cc726ebfc5744",
+    "gcsd-cli": "31ec41c91ee96a1aeb53d1a7c59fdc29710628f2",
+    "gcsd-mcp": "3039cd9dbffa67ed1eb340463394b9ebbba5a85c",
+    "gcsd-policy": "9783c4c1ce39273e395f3e70ec2f1b8d0950dced"
+  },
+  "dependencies": {
+    "Open WebUI": "0.14.3 slim",
+    "PostgreSQL": "16",
+    "vectorExtension": "pgvector"
+  },
+  "platform": "Ubuntu 24.04 amd64",
+  "product": "Guarded Continuous Software Development",
+  "released": false,
+  "status": "integration baseline"
+}
